@@ -1,0 +1,35 @@
+// Power BI Desktop | Create each measure separately in the sales table.
+// Uses the automatic date hierarchy on sales[date].
+
+Total Sales = SUM(sales[quantity])
+
+Sales Last Year =
+CALCULATE(
+    [Total Sales],
+    SAMEPERIODLASTYEAR(sales[date].[Date])
+)
+
+Sales YoY Growth =
+DIVIDE(
+    [Total Sales] - [Sales Last Year],
+    [Sales Last Year]
+)
+
+Sales YTD =
+TOTALYTD(
+    [Total Sales],
+    sales[date].[Date]
+)
+
+Sales Last YTD =
+CALCULATE(
+    [Sales YTD],
+    SAMEPERIODLASTYEAR(sales[date].[Date])
+)
+
+YoY Color =
+IF(
+    [Sales YoY Growth] < 0,
+    "#FF0000",
+    "#1428A0"
+)
