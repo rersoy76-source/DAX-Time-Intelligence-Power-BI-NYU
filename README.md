@@ -4,6 +4,8 @@ Which months gained or lost sales volume compared with the same month a year ear
 
 This Workintech portfolio project uses two Power BI report pages to answer those questions. **Total Sales counts units sold.** Revenue would require a separate calculation using the product price.
 
+[Download the Power BI report (.pbix)](https://github.com/rersoy76-source/DAX-Time-Intelligence-Power-BI-NYU/raw/refs/heads/main/DAX-Time-Intelligence-Power-BI-NYU.pbix) and open it in Power BI Desktop to explore the saved visuals and year filters.
+
 ## Reading the report
 
 1. **Trend and cumulative sales** — Select one year in the slicer. Compare monthly volume with the prior year, then use the growth line to identify declines. The area chart accumulates units from January 1 through each date and resets each January.
@@ -37,4 +39,4 @@ For the clustered column chart, use Month on the X-axis and Sales Last Year foll
 - Check an individual month by dividing the change in units by the prior-year quantity.
 - Clear the year slicer to inspect the annual resets. Select one year again before comparing monthly columns.
 
-The public repository contains the measure definitions and setup guide. The source files and Power BI report remain local.
+The report includes imported data. The original Excel and CSV files are separate and are required only to refresh or rebuild the model.
